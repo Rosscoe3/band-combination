@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="description" content="An interactive tool that lets you mix Landsat bands and explore how different band combinations reveal unique details of Earth’s surface." />
+    <title>Unity WebGL Player | Band Combination Interactive</title>
+    
+    <script id="parsely-cfg" src="//cdn.parsely.com/keys/science.nasa.gov/p.js" async defer></script>
+  </head>
+  <body style="text-align: center">
+    <canvas id="unity-canvas" style="width: 960px; height: 600px; background: #131313"></canvas>
+    <script src="./assets/August18th-build.loader.js"></script>
+    <script>
+      createUnityInstance(document.querySelector("#unity-canvas"), {
+        dataUrl: "./assets/August18th-build.data.unityweb",
+        frameworkUrl: "./assets/August18th-build.framework.js.unityweb",
+        codeUrl: "./assets/August18th-build.wasm.unityweb",
+        streamingAssetsUrl: "StreamingAssets",
+        companyName: "NASA",
+        productName: "Band Combination Interactive",
+        productVersion: "1.0",
+      });
+    </script>
+  </body>
+</html>
